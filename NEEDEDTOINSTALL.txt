@@ -1,0 +1,8 @@
+Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope Process
+python -m venv venv
+.\venv\Scripts\activate
+pip install flet
+pip install flet[desktop]
+python.exe -m pip install --upgrade pip
+pip install "flet[all]"
+flet run --web --port 8550 --host 192.168.1.159 main.py
